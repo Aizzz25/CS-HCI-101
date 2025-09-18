@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About</title>
+  <!-- Bootstrap 5 CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      margin: 0;
+      font-family: 'italic', inherit;
+      overflow-x: hidden;
+    }
+    .hero {
+      position: relative;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-align: center;
+      padding: 0 20px;
+      /*background: url('images/bg2.jpg') no-repeat center center/cover; /* background only */
+    }
+    .hero-content {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      z-index: 2;
+      max-width: 900px;
+      text-shadow: 0 2px 4px rgba(0, 0, 0, 0.6);
+    }
+    .intro-title {
+      font-family: 'times new roman', cursive;
+      font-size: 3rem;
+      margin-bottom: 20px;
+    }
+    .intro-text {
+      font-size: 1.1rem;
+      line-height: 1.7;
+    }
+    .carousel-inner img {
+      width: 100%;
+      height: 100vh;
+      object-fit: cover;
+    }
+    .carousel-item::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0, 0, 0, 0.4); /* dark overlay for readability */
+    }
+  </style>
+</head>
+<body>
+
+<!-- Hero Section with Carousel as Background -->
+<div class="hero">
+
+  <!-- Carousel -->
+  <div id="aboutCarousel" class="carousel slide carousel-fade w-100 h-100" data-bs-ride="carousel">
+
+
+
+    <div class="carousel-inner">
+
+      <!-- Slide 1 -->
+      <div class="carousel-item active">
+        <img src="images/bg3.jpg" class="d-block w-100" alt="Slide 1">
+        <div class="hero-content container">
+          <h1 class="intro-title">🤖 The World of Computer Science 🤖</h1>
+          <p class="intro-text">
+            Computer Science is one of the fastest-growing and most influential fields in the modern world. 
+            It blends mathematics, logic, and creativity to design systems, software, and technologies that impact nearly every aspect of daily life.
+          </p>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="carousel-item">
+        <img src="images/bg2.jpg" class="d-block w-100" alt="Slide 2">
+        <div class="hero-content container">
+          <h1 class="intro-title">💡 Benefits of Studying Computer Science 💡</h1>
+          <p class="intro-text">
+            <h5>Career Flexibility – Work in any industry: healthcare, business, government, education, or entertainment.</h5>
+            <h5>Job Security – With digital transformation worldwide, computer science skills are always in demand.</h5>
+            <h5>Creativity & Innovation – Develop apps, games, and new technologies that change how we live.</h5>
+            <h5>Global Connectivity – Collaborate with people across the world through technology.</h5>
+            <h5>Research Opportunities – Contribute to advancements in AI, quantum computing, and biotechnology.</h5>
+          </p>
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="carousel-item">
+        <img src="images/bg3.jpg" class="d-block w-100" alt="Slide 3">
+        <div class="hero-content container">
+          <h1 class="intro-title">📊 Specializations in Computer Science 📊</h1>
+          <p class="intro-text">
+            <h5>Artificial Intelligence & Machine Learning – Designing smart systems that think and adapt.</h5>
+            <h5>Cybersecurity – Safeguarding systems from threats and attacks.</h5>
+            <h5>Software Engineering – Building reliable applications and platforms.</h5>
+            <h5>Data Science & Big Data – Turning information into actionable insights.</h5>
+            <h5>Human–Computer Interaction (HCI) – Making technology user-friendly.</h5>
+            <h5>Networking & Cloud Computing – Connecting the world through data.</h5>
+            <h5>Game Development – Creating immersive and interactive experiences.</h5>
+            <h5>Robotics – Designing intelligent machines.</h5>
+          </p>
+        </div>
+      </div>
+
+      <!-- Slide 4 -->
+      <div class="carousel-item">
+        <img src="images/bg2.jpg" class="d-block w-100" alt="Slide 4">
+        <div class="hero-content container">
+          <h1 class="intro-title">💻 Career Outlook 💻</h1>
+          <p class="intro-text">
+            <h5>Mobile App Developer</h5>
+            <h5>Cloud Engineer</h5>
+            <h5>Blockchain Developer</h5>
+            <h5>Systems Architect</h5>
+            <h5>AI Research Scientist</h5>
+            <h5>IT Project Manager</h5>
+          </p>
+        </div>
+      </div>
+
+      <!-- Slide 5 -->
+      <div class="carousel-item">
+        <img src="images/bg3.jpg" class="d-block w-100" alt="Slide 5">
+        <div class="hero-content container">
+          <h1 class="intro-title">🧩 Core Competencies You’ll Gain 🧩</h1>
+          <p class="intro-text">
+            <h5>Technical Skills – Programming, system design, debugging.</h5>
+            <h5>Soft Skills – Leadership, teamwork, and adaptability.</h5>
+            <h5>Problem-Solving – Tackling real-world issues with technology.</h5>
+            <h5>Project Management – Planning and delivering software solutions.</h5>
+            <h5>Innovation – Thinking outside the box to design future tech.</h5>
+          </p>
+        </div>
+      </div>
+
+       <!-- Slide 6 -->
+      <div class="carousel-item">
+        <img src="images/bg2.jpg" class="d-block w-100" alt="Slide 6">
+        <div class="hero-content container">
+          <h1 class="intro-title">📱 Computer Science in Society 📱</h1>
+          <p class="intro-text">
+           <h5>Medicine: Telemedicine, robotic surgeries, wearable health trackers</h5>
+            <h5>Business: Online shopping platforms, fintech solutions, supply chain automation</h5>
+            <h5>Education: Virtual classrooms, AI tutors, e-learning apps</h5>
+            <h5>Environment: Smart energy systems, climate change modeling, green technologies</h5>
+            <h5>Transportation: GPS navigation, autonomous vehicles, traffic management systems</h5>
+          </p>
+        </div>
+      </div>
+
+      <!-- Slide 7 -->
+      <div class="carousel-item">
+        <img src="images/bg3.jpg" class="d-block w-100" alt="Slide 3">
+        <div class="hero-content container">
+          <h1 class="intro-title">🔮 The Evolution of Computer Science 🔮</h1>
+          <p class="intro-text">
+            <h5>Quantum Computing – Faster processing power for complex problems.</h5>
+            <h5>Artificial Intelligence – Smarter automation and decision-making systems.</h5>
+            <h5>Blockchain – Secure digital transactions beyond cryptocurrencies.</h5>
+            <h5>Metaverse & Virtual Reality – Immersive digital spaces.</h5>
+            <h5>Internet of Things (IoT) – Smarter homes, cities, and workplaces.</h5>
+            </p>
+        </div>
+      </div>
+
+      <!-- Slide 8 -->
+      <div class="carousel-item">
+        <img src="images/bg2.jpg" class="d-block w-100" alt="Slide 3">
+        <div class="hero-content container">
+          <h1 class="intro-title">📜 Student Opportunities 📜</h1>
+          <p class="intro-text">
+           <h5>Innovation Challenges & Coding Events – Test skills and teamwork.</h5>
+            <h5>Internships – Gain real-world experience with tech companies.</h5>
+            <h5>Research Projects – Work with professors on cutting-edge technologies.</h5>
+            <h5>Clubs & Organizations – Join coding clubs, robotics teams, and IT societies.</h5>
+            <h5>Certifications – Earn badges in cloud computing, cybersecurity, or AI.</h5>
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Controls -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#aboutCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#aboutCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+</div>
+
+<!-- Bootstrap Bundle JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
